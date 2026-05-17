@@ -1,0 +1,14 @@
+# 项目依赖库
+
+# 核心库
+python-docx==0.8.11
+
+# 打包工具
+PyInstaller==6.18.0
+
+# 开发工具
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
+
+# 注意：tkinter是Python标准库，无需单独安装
